@@ -1,0 +1,1587 @@
+{
+  "meta": {
+    "title": "Hot Wheels AcceleRacers Wiki API",
+    "version": "1.3.0",
+    "language": "en",
+    "lastUpdated": "2026-11-19",
+    "license": "Personal use; review rights before redistributing texts, trademarks or visual material.",
+    "dataQualityNotes": [
+      "This API is an initial personal-wiki database, not a claim that absolutely all published data has been collected.",
+      "Historical data has been summarized and written for this API; relationships or details from community sources must be verified before being presented as official canon.",
+      "Driver names associated with some vehicles come from community listings and may need further verification.",
+      "The specific effects of some AcceleChargers, thinly developed character entries and vehicle variants remain pending verification where there is not enough evidence.",
+      "Forest Realm is a hypothesis and the four Unknown Realm Symbol records remain unidentified; they must not be presented as confirmed canonical names or facts.",
+      "The realms collection contains 30 research records: 25 catalogued names, one hypothesis and four unidentified symbols. It does not equal 30 fully confirmed identities.",
+      "The classification of Realm records is kept in the documentation, not as fields of the JSON object.",
+      "Descriptions are summarized and written for this API; no long passages are copied from third-party materials."
+    ]
+  },
+  "movies": [
+    {
+      "id": "movie-ignition",
+      "title": "Ignition",
+      "number": 1,
+      "releaseDate": "2005-01-08",
+      "releaseType": "Cartoon Network first airing",
+      "durationMinutes": "1:00",
+      "synopsis": "Gelorum and the Racing Drones seize the Wheel of Power and begin accessing the Racing Realms. Dr. Tezla gathers World Race drivers to stop them. After a difficult first race in Storm Realm, Teku and the Metal Maniacs race the Drones in Swamp Realm, and Nolo wins the AcceleCharger.",
+      "featuredRealms": [
+        "realm-storm-realm",
+        "realm-swamp-realm"
+      ],
+      "imagen":"assets/images/movies/movie-ignition.jpg"
+    },
+    {
+      "id": "movie-speed-of-silence",
+      "title": "The Speed of Silence",
+      "number": 2,
+      "releaseDate": "2005-03-19",
+      "releaseType": "Cartoon Network first airing",
+      "dvdReleaseDate": "2005-08-23",
+      "durationMinutes": "1:00",
+      "synopsis": "The drivers debut upgrades and race in Water Realm and Metro Realm. Porkchop's fear of water causes the loss of Jack Hammer; later, the Drones' Sweeper captures vehicles and drivers. The film raises suspicions about the presence of the Silencerz.",
+      "featuredRealms": [
+        "realm-water-realm",
+        "realm-metro-realm"
+      ],
+      "imagen":"assets/images/movies/movie-speed-of-silence.jpg"
+    },
+    {
+      "id": "movie-breaking-point",
+      "title": "Breaking Point",
+      "number": 3,
+      "releaseDate": "2005-06-25",
+      "releaseType": "Cartoon Network first airing",
+      "dvdReleaseDate": "2006-03-28",
+      "durationMinutes": "1:00",
+      "synopsis": "The story digs into the origin of the Racing Drones, the presence of the Silencerz and the conflict between Kurt and Mark Wylde. The main races take place in Neon Pipeline Realm and Junk Realm. Kurt wins the Junk Realm AcceleCharger, but Mark is captured by the Drones.",
+      "featuredRealms": [
+        "realm-neon-pipeline-realm",
+        "realm-junk-realm"
+      ], 
+      "imagen":"assets/images/movies/movie-breaking-point.jpg"
+    },
+    {
+      "id": "movie-ultimate-race",
+      "title": "The Ultimate Race",
+      "number": 4,
+      "releaseDate": "2005-10-01",
+      "releaseType": "Cartoon Network first airing",
+      "durationMinutes": "1:00",
+      "synopsis": "Teku and the Metal Maniacs team up to infiltrate the Racing Drones' base and rescue Markie. Gelorum opens the way to the ultimate race. Vert races her through shortened versions of the Realms and is recognized by an Acceleron as a true AcceleRacer.",
+      "featuredRealms": [
+        "realm-cosmic-realm"
+      ],      
+      "imagen":"assets/images/movies/movie-ultimate-race.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "id": "video-cavern-11",
+      "title": "Cavern Realm 1.1",
+      "kind": "website_micro_episode",
+      "sequence": 1,
+      "releaseYear": 2005,
+      "realmId": "realm-cavern-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cavern-11.jpg"
+    },
+    {
+      "id": "video-cavern-12",
+      "title": "Cavern Realm 1.2",
+      "kind": "website_micro_episode",
+      "sequence": 2,
+      "releaseYear": 2005,
+      "realmId": "realm-cavern-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cavern-12.jpg"
+    },
+    {
+      "id": "video-lava-13",
+      "title": "Lava Realm 1.3",
+      "kind": "website_micro_episode",
+      "sequence": 3,
+      "releaseYear": 2005,
+      "realmId": "realm-lava-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-lava-13.jpg"
+    },
+    {
+      "id": "video-lava-14",
+      "title": "Lava Realm 1.4",
+      "kind": "website_micro_episode",
+      "sequence": 4,
+      "releaseYear": 2005,
+      "realmId": "realm-lava-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-lava-14.jpg"
+    },
+    {
+      "id": "video-cliffside-21",
+      "title": "Cliffside Realm 2.1",
+      "kind": "website_micro_episode",
+      "sequence": 5,
+      "releaseYear": 2005,
+      "realmId": "realm-cliffside-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cliffside-21.jpg"
+    },
+    {
+      "id": "video-cliffside-22",
+      "title": "Cliffside Realm 2.2",
+      "kind": "website_micro_episode",
+      "sequence": 6,
+      "releaseYear": 2005,
+      "realmId": "realm-cliffside-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cliffside-22.jpg"
+
+    },
+    {
+      "id": "video-cliffside-23",
+      "title": "Cliffside Realm 2.3",
+      "kind": "website_micro_episode",
+      "sequence": 7,
+      "releaseYear": 2005,
+      "realmId": "realm-cliffside-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cliffside-23.jpg"    
+    },
+    {
+      "id": "video-ice-24",
+      "title": "Ice Realm 2.4",
+      "kind": "website_micro_episode",
+      "sequence": 8,
+      "releaseYear": 2005,
+      "realmId": "realm-ice-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-ice-24.jpg"    
+    },
+    {
+      "id": "video-ice-25",
+      "title": "Ice Realm 2.5",
+      "kind": "website_micro_episode",
+      "sequence": 9,
+      "releaseYear": 2005,
+      "realmId": "realm-ice-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-ice-25.jpg" 
+    },
+    {
+      "id": "video-ice-26",
+      "title": "Ice Realm 2.6",
+      "kind": "website_micro_episode",
+      "sequence": 10,
+      "releaseYear": 2005,
+      "realmId": "realm-ice-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-ice-26.jpg" 
+    },
+    {
+      "id": "video-ruins-31",
+      "title": "Ruins Realm 3.1",
+      "kind": "website_micro_episode",
+      "sequence": 11,
+      "releaseYear": 2005,
+      "realmId": "realm-ruins-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-ruins-31.jpg" 
+    },
+    {
+      "id": "video-ruins-32",
+      "title": "Ruins Realm 3.2",
+      "kind": "website_micro_episode",
+      "sequence": 12,
+      "releaseYear": 2005,
+      "realmId": "realm-ruins-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-ruins-32.jpg"
+    },
+    {
+      "id": "video-ruins-33",
+      "title": "Ruins Realm 3.3",
+      "kind": "website_micro_episode",
+      "sequence": 13,
+      "releaseYear": 2005,
+      "realmId": "realm-ruins-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-ruins-33.jpg"
+    },
+    {
+      "id": "video-cosmic-34",
+      "title": "Cosmic Realm 3.4",
+      "kind": "website_micro_episode",
+      "sequence": 14,
+      "releaseYear": 2005,
+      "realmId": "realm-cosmic-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cosmic-34.jpg"
+    },
+    {
+      "id": "video-cosmic-35",
+      "title": "Cosmic Realm 3.5",
+      "kind": "website_micro_episode",
+      "sequence": 15,
+      "releaseYear": 2005,
+      "realmId": "realm-cosmic-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cosmic-35.jpg"
+    },
+    {
+      "id": "video-cosmic-36",
+      "title": "Cosmic Realm 3.6",
+      "kind": "website_micro_episode",
+      "sequence": 16,
+      "releaseYear": 2005,
+      "realmId": "realm-cosmic-realm",
+      "description": "Web micro-episode listed in the historical Accelepedia archive. The detailed story entry is pending transcription and verification.",
+      "imagen":"assets/images/videos/video-cosmic-36.jpg"
+    }
+  ],
+  "teams": [
+    {
+      "id": "teku",
+      "name": "Teku",
+      "category": "racing_team",
+      "leaderId": "char-nolo-pasaro",
+      "description": "Team of drivers associated with technology, tuner style and music. Their cars usually have a modern look and high-performance modifications.",
+      "style": [
+        "technology",
+        "tuning",
+        "music"
+      ],
+      "primaryColor": "blue/cyan",
+      "memberIds": [
+        "char-nolo-pasaro",
+        "char-vert-wheeler",
+        "char-kurt-wylde",
+        "char-karma-eiss",
+        "char-shirako-takamoto",
+        "char-tone-pasaro"
+      ],
+      "imagen":"assets/images/teams/teku.jpg"
+    },
+    {
+      "id": "metal-maniacs",
+      "name": "Metal Maniacs",
+      "category": "racing_team",
+      "leaderId": "char-tork-maddox",
+      "description": "Rival team of Teku, associated with muscle cars, powerful engines and a more aggressive style. The rivalry between the two teams evolves into cooperation.",
+      "style": [
+        "muscle cars",
+        "power",
+        "rock"
+      ],
+      "primaryColor": "red/black",
+      "memberIds": [
+        "char-tork-maddox",
+        "char-mark-wylde",
+        "char-taro-kitano",
+        "char-porkchop-riggs",
+        "char-monkey-mcclurg",
+        "char-sparky"
+      ],
+      "imagen":"assets/images/teams/metal-maniacs.jpg"
+    },
+    {
+      "id": "racing-drones",
+      "name": "Racing Drones",
+      "category": "antagonist_racing_team",
+      "leaderId": "char-gelorum",
+      "description": "Army of robotic drivers created by the Accelerons to compete in the Racing Realms. Under Gelorum's leadership, it chases the AcceleChargers and seeks to dominate the competition.",
+      "style": [
+        "robotics",
+        "mass production",
+        "advanced technology"
+      ],
+      "primaryColor": "black/green",
+      "memberIds": [
+        "char-gelorum",
+        "char-rd-l1",
+        "char-rd-s1",
+        "char-md-01",
+        "char-rd-w1"
+      ],
+      "imagen":"assets/images/teams/racing-drones.jpg"
+    },
+    {
+      "id": "silencerz",
+      "name": "Silencerz",
+      "category": "mysterious_racing_team",
+      "leaderId": "char-major-jack-wheeler",
+      "description": "Secret organization of drivers with advanced technology and ties to the Wheeler family's past. Their identity and goals are revealed gradually throughout the series.",
+      "style": [
+        "advanced technology",
+        "stealth"
+      ],
+      "primaryColor": "gray/silver",
+      "memberIds": [
+        "char-major-jack-wheeler",
+        "char-x-88"
+      ],
+      "imagen":"assets/images/teams/silencerz.jpg"
+    },
+    {
+      "id": "tezla-team",
+      "name": "Dr. Tezla's Team",
+      "category": "supporting_group",
+      "leaderId": "char-dr-peter-tezla",
+      "description": "Support and coordination group assembled by Dr. Tezla to stop the Racing Drones from getting all the AcceleChargers. It is not one of the four main teams of the car line.",
+      "style": [
+        "research",
+        "support",
+        "strategy"
+      ],
+      "primaryColor": "white/blue",
+      "memberIds": [
+        "char-lani-tam",
+        "char-gig",
+        "char-brian-kadeem",
+        "char-banjee-castillo",
+        "char-dr-peter-tezla",
+        "char-alec-hud-wood",
+        "char-dan-dresden"
+      ],
+      "imagen":null
+    }
+  ],
+  "characters": [
+    {
+      "id": "char-nolo-pasaro",
+      "name": "Nolo Pasaro",
+      "teamId": "teku",
+      "role": "leader",
+      "voiceActor": "Dexter Bell",
+      "description": "Leader of Teku after the death of his brother Tone. His rivalry with Tork and his growth as a leader are an important part of the story.",
+      "vehicleNames": [
+        "Synkro",
+        "High Voltage",
+        "SpecTyte"
+      ],
+      "imagen":"assets/images/characters/char-nolo-pasaro.jpg"
+    },
+    {
+      "id": "char-vert-wheeler",
+      "name": "Vert Wheeler",
+      "teamId": "teku",
+      "role": "driver",
+      "voiceActor": "Andrew Francis",
+      "description": "Driver from World Race. His talent and his relationship with the Accelerons make him a central figure of the story.",
+      "vehicleNames": [
+        "Deora II",
+        "Power Rage",
+        "Reverb"
+      ],
+      "imagen":"assets/images/characters/char-vert-wheeler.jpg"
+    },
+    {
+      "id": "char-kurt-wylde",
+      "name": "Kurt Wylde",
+      "teamId": "teku",
+      "role": "driver",
+      "voiceActor": "Brian Drummond",
+      "description": "Teku driver and brother of Mark Wylde. His relationship with Mark goes through a major conflict.",
+      "vehicleNames": [
+        "Sling Shot",
+        "Battle Spec"
+      ],
+      "imagen":"assets/images/characters/char-kurt-wylde.jpg"
+    },
+    {
+      "id": "char-karma-eiss",
+      "name": "Karma Eiss",
+      "teamId": "teku",
+      "role": "driver",
+      "voiceActor": "Lisa Ann Beley",
+      "description": "Teku driver, observant and strategic; she helps resolve conflicts between the teams.",
+      "vehicleNames": [
+        "Chicane"
+      ],
+      "imagen":"assets/images/characters/char-karma-eiss.jpg"
+    },
+    {
+      "id": "char-shirako-takamoto",
+      "name": "Shirako Takamoto",
+      "teamId": "teku",
+      "role": "driver",
+      "voiceActor": "Kirby Morrow",
+      "description": "Teku driver and music enthusiast; he drives accompanied by his sound system.",
+      "vehicleNames": [
+        "Bassline",
+        "Nightlife"
+      ],
+      "imagen":"assets/images/characters/char-shirako-takamoto.jpg"
+    },
+    {
+      "id": "char-tone-pasaro",
+      "name": "Tone Pasaro",
+      "teamId": "teku",
+      "role": "former_driver",
+      "voiceActor": "Craig Veroni",
+      "description": "Nolo's brother. His death before the main events fuels the initial conflict between Nolo and Tork.",
+      "vehicleNames": [
+        "Synkro"
+      ],
+      "imagen":"assets/images/characters/char-tone-pasaro.jpg"
+    },
+    {
+      "id": "char-tork-maddox",
+      "name": "Tork Maddox",
+      "teamId": "metal-maniacs",
+      "role": "leader",
+      "voiceActor": "Adrian Holmes",
+      "description": "Leader of the Metal Maniacs. His conflict with Nolo is tied to Tone's death, although they end up working together.",
+      "vehicleNames": [
+        "Hollowback"
+      ],
+      "imagen":"assets/images/characters/char-tork-maddox.jpg"
+    },
+    {
+      "id": "char-mark-wylde",
+      "name": "Mark 'Markie' Wylde",
+      "teamId": "metal-maniacs",
+      "role": "driver",
+      "voiceActor": "Will Sanderson",
+      "description": "Kurt's brother. His past and his capture by the Racing Drones are central elements of the plot.",
+      "vehicleNames": [
+        "Spine Buster",
+        "Flathead Fury"
+      ],
+      "imagen":"assets/images/characters/char-mark-wylde.jpg"
+    },
+    {
+      "id": "char-taro-kitano",
+      "name": "Taro Kitano",
+      "teamId": "metal-maniacs",
+      "role": "driver",
+      "voiceActor": "Kevan Ohtsji",
+      "description": "Metal Maniacs driver, known for his skill behind the wheel and his sporting rivalry with other drivers.",
+      "vehicleNames": [
+        "'70 Plymouth Road Runner",
+        "Rivited"
+      ],
+      "imagen":"assets/images/characters/char-taro-kitano.jpg"
+    },
+    {
+      "id": "char-porkchop-riggs",
+      "name": "Deezel 'Porkchop' Riggs",
+      "teamId": "metal-maniacs",
+      "role": "driver",
+      "voiceActor": "David Kaye",
+      "description": "Metal Maniacs driver. His nickname is Porkchop, and his fear of water influences the events of The Speed of Silence.",
+      "vehicleNames": [
+        "Jack Hammer",
+        "Piledriver",
+        "Old Smokey"
+      ],
+      "imagen":"assets/images/characters/char-porkchop-riggs.jpg"
+    },
+    {
+      "id": "char-monkey-mcclurg",
+      "name": "Mitchell 'Monkey' McClurg",
+      "teamId": "metal-maniacs",
+      "role": "driver",
+      "voiceActor": "Andrew Duncan",
+      "description": "Metal Maniacs driver, known for his eccentric personality and his inventions and modifications.",
+      "vehicleNames": [
+        "Rollin' Thunder",
+        "Rat-ified"
+      ],
+      "imagen":"assets/images/characters/char-monkey-mcclurg.jpg"
+    },
+    {
+      "id": "char-sparky",
+      "name": "Sparky",
+      "teamId": "metal-maniacs",
+      "role": "support_character",
+      "voiceActor": "Not credited here",
+      "description": "Small robot helper who accompanies Vert during part of The Ultimate Race.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-sparky.jpg"
+    },
+    {
+      "id": "char-major-jack-wheeler",
+      "name": "Major Jack 'Rabbit' Wheeler",
+      "teamId": "silencerz",
+      "role": "leader",
+      "voiceActor": "John Payne",
+      "description": "Father of Vert Wheeler and a prominent member of the Silencerz. His identity within the organization is revealed at the end of the series.",
+      "vehicleNames": [
+        "Iridium"
+      ],
+      "imagen":"assets/images/characters/char-major-jack-wheeler.jpg"
+    },
+    {
+      "id": "char-x-88",
+      "name": "X-88",
+      "teamId": "silencerz",
+      "role": "robot",
+      "voiceActor": "Not credited here",
+      "description": "Robotic unit associated with the Silencerz. The character information available in the historical index is limited.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-x-88.jpg"
+    },
+    {
+      "id": "char-gelorum",
+      "name": "Gelorum",
+      "teamId": "racing-drones",
+      "role": "leader",
+      "voiceActor": "Kathleen Barr",
+      "description": "Leader of the Racing Drones. She was created by the Accelerons and uses a humanoid appearance to lead her army.",
+      "vehicleNames": [
+        "RD-09"
+      ],
+      "imagen":"assets/images/characters/char-gelorum.jpg"
+    },
+    {
+      "id": "char-rd-l1",
+      "name": "RD-L1",
+      "teamId": "racing-drones",
+      "role": "drone_commander",
+      "voiceActor": "Mark Oliver",
+      "description": "Commander of the Racing Drones and pilot of their combat vehicles.",
+      "vehicleNames": [
+        "RD-05",
+        "RD-08"
+      ],
+      "imagen":"assets/images/characters/char-rd-l1.jpg"
+    },
+    {
+      "id": "char-rd-s1",
+      "name": "RD-S1",
+      "teamId": "racing-drones",
+      "role": "drone_commander",
+      "voiceActor": "Mark Oliver",
+      "description": "Command unit of the Racing Drones. S1-type units are part of their driver forces.",
+      "vehicleNames": [
+        "RD-02",
+        "RD-06"
+      ],
+      "imagen":"assets/images/characters/char-rd-s1.jpg"
+    },
+    {
+      "id": "char-md-01",
+      "name": "MD-01",
+      "teamId": "racing-drones",
+      "role": "drone",
+      "voiceActor": "Not credited here",
+      "description": "Unit identified in the AcceleRacers character archive. Its detailed profile requires further verification.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-md-01.jpg"
+    },
+    {
+      "id": "char-rd-w1",
+      "name": "RD-W1",
+      "teamId": "racing-drones",
+      "role": "drone",
+      "voiceActor": "Not credited here",
+      "description": "Racing Drones unit included in the historical character index.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-rd-w1.jpg"
+    },
+    {
+      "id": "char-lani-tam",
+      "name": "Lani Tam",
+      "teamId": "tezla-team",
+      "role": "coordinator",
+      "voiceActor": "Venus Terzo",
+      "description": "Collaborator of Dr. Tezla. She helps coordinate the drivers and discovers important information about Gig.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-lani-tam.jpg"
+    },
+    {
+      "id": "char-gig",
+      "name": "Gig",
+      "teamId": "tezla-team",
+      "role": "robot_assistant",
+      "voiceActor": "Kasper Michaels",
+      "description": "Dr. Tezla's robotic assistant. His secret affiliation with the Silencerz is revealed in The Ultimate Race.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-gig.jpg"
+    },
+    {
+      "id": "char-brian-kadeem",
+      "name": "Brian 'Zone' Kadeem",
+      "teamId": "tezla-team",
+      "role": "former_driver",
+      "voiceActor": "Cusse Mankuma",
+      "description": "Driver connected to the original World Race group. He is captured and partially converted into a Racing Drone.",
+      "vehicleNames": [],
+      "imagen":"assets/images/characters/char-brian-kadeem.jpg"
+    },
+    {
+      "id": "char-dr-peter-tezla",
+      "name": "Dr. Peter Tezla",
+      "teamId": "tezla-team",
+      "role": "scientist",
+      "voiceActor": "Michael Donovan",
+      "description": "Scientist who investigates the Wheel of Power and organizes the drivers to compete against the Racing Drones.",
+      "vehicleNames": [
+        "Nitrium"
+      ],
+      "imagen":"assets/images/characters/char-dr-peter-tezla.jpg"
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-reverb",
+      "name": "Reverb",
+      "teamId": "teku",
+      "driver": "Vert Wheeler",
+      "kind": "car",
+      "description": "Teku vehicle introduced in Breaking Point; it is Vert's main car in the final film.",
+      "imagen":"assets/images/vehicles/veh-reverb.jpg"
+    },
+    {
+      "id": "veh-drift-tech",
+      "name": "Drift Tech",
+      "teamId": "teku",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "Vehicle included in the historical Teku catalogue; its on-screen driver is not confirmed in this database.",
+      "imagen":"assets/images/vehicles/veh-drift-tech.jpg"
+    },
+    {
+      "id": "veh-synkro",
+      "name": "Synkro",
+      "teamId": "teku",
+      "driver": "Tone Pasaro / Nolo Pasaro",
+      "kind": "car",
+      "description": "Teku vehicle associated first with Tone and later with Nolo.",
+      "imagen":"assets/images/vehicles/veh-synkro.jpg"
+    },
+    {
+      "id": "veh-chicane",
+      "name": "Chicane",
+      "teamId": "teku",
+      "driver": "Karma Eiss",
+      "kind": "car",
+      "description": "Teku vehicle driven by Karma Eiss.",
+      "imagen":"assets/images/vehicles/veh-chicane.jpg"
+    },
+    {
+      "id": "veh-battle-spec",
+      "name": "Battle Spec",
+      "teamId": "teku",
+      "driver": "Kurt Wylde",
+      "kind": "car",
+      "description": "Teku vehicle associated with Kurt Wylde; it also appears linked to a Silencerz disguise in The Speed of Silence.",
+      "imagen":"assets/images/vehicles/veh-battle-spec.jpg"
+    },
+    {
+      "id": "veh-power-rage",
+      "name": "Power Rage",
+      "teamId": "teku",
+      "driver": "Vert Wheeler",
+      "kind": "car",
+      "description": "Teku vehicle used by Vert before switching to Reverb.",
+      "imagen":"assets/images/vehicles/veh-power-rage.jpg"
+    },
+    {
+      "id": "veh-high-voltage",
+      "name": "High Voltage",
+      "teamId": "teku",
+      "driver": "Nolo Pasaro",
+      "kind": "car",
+      "description": "Teku vehicle driven by Nolo Pasaro.",
+      "imagen":"assets/images/vehicles/veh-high-voltage.jpg"
+    },
+    {
+      "id": "veh-spectyte",
+      "name": "SpecTyte",
+      "teamId": "teku",
+      "driver": "Nolo Pasaro",
+      "kind": "car",
+      "description": "Teku vehicle driven by Nolo in Breaking Point.",
+      "imagen":"assets/images/vehicles/veh-spectyte.jpg"
+    },
+    {
+      "id": "veh-bassline",
+      "name": "Bassline",
+      "teamId": "teku",
+      "driver": "Shirako Takamoto",
+      "kind": "car",
+      "description": "Teku vehicle driven by Shirako Takamoto.",
+      "imagen":"assets/images/vehicles/veh-bassline.jpg"
+    },
+    {
+      "id": "veh-nightlife",
+      "name": "Nightlife",
+      "teamId": "teku",
+      "driver": "Shirako Takamoto",
+      "kind": "motorcycle",
+      "description": "Teku motorcycle introduced in Breaking Point.",
+      "imagen":"assets/images/vehicles/veh-nightlife.jpg"
+    },
+    {
+      "id": "veh-deora-ii",
+      "name": "Deora II",
+      "teamId": "teku",
+      "driver": "Vert Wheeler",
+      "kind": "car",
+      "description": "Hot Wheels model associated with Vert Wheeler and the Teku team.",
+      "imagen":"assets/images/vehicles/veh-deora-ii.jpg"
+    },
+    {
+      "id": "veh-sling-shot",
+      "name": "Sling Shot",
+      "teamId": "teku",
+      "driver": "Kurt Wylde",
+      "kind": "car",
+      "description": "Teku vehicle associated with Kurt Wylde in collector catalogues and fan wikis.",
+      "imagen":"assets/images/vehicles/veh-sling-shot.jpg"
+    },
+    {
+      "id": "veh-power-bomb",
+      "name": "Power Bomb",
+      "teamId": "metal-maniacs",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "Vehicle included in the Metal Maniacs assortment; who drives it on screen is not confirmed here.",
+      "imagen":"assets/images/vehicles/veh-power-bomb.jpg"
+    },
+    {
+      "id": "veh-piledriver",
+      "name": "Piledriver",
+      "teamId": "metal-maniacs",
+      "driver": "Deezel 'Porkchop' Riggs",
+      "kind": "car",
+      "description": "Metal Maniacs vehicle associated with Porkchop Riggs.",
+      "imagen":"assets/images/vehicles/veh-piledriver.jpg"
+    },
+    {
+      "id": "veh-flathead-fury",
+      "name": "Flathead Fury",
+      "teamId": "metal-maniacs",
+      "driver": "Mark 'Markie' Wylde",
+      "kind": "car",
+      "description": "Vehicle built by Mark Wylde and used by the Metal Maniacs.",
+      "imagen":"assets/images/vehicles/veh-flathead-fury.jpg"
+    },
+    {
+      "id": "veh-rivited",
+      "name": "Rivited",
+      "teamId": "metal-maniacs",
+      "driver": "Taro Kitano",
+      "kind": "car",
+      "description": "Metal Maniacs vehicle driven by Taro Kitano.",
+      "imagen":"assets/images/vehicles/veh-rivited.jpg"
+    },
+    {
+      "id": "veh-hollowback",
+      "name": "Hollowback",
+      "teamId": "metal-maniacs",
+      "driver": "Tork Maddox",
+      "kind": "car",
+      "description": "Signature vehicle of Tork Maddox in the Metal Maniacs.",
+      "imagen":"assets/images/vehicles/veh-hollowback.jpg"
+    },
+    {
+      "id": "veh-rollin-thunder",
+      "name": "Rollin' Thunder",
+      "teamId": "metal-maniacs",
+      "driver": "Mitchell 'Monkey' McClurg",
+      "kind": "car",
+      "description": "Vehicle associated with Monkey McClurg.",
+      "imagen":"assets/images/vehicles/veh-rollin-thunder.jpg"
+    },
+    {
+      "id": "veh-spine-buster",
+      "name": "Spine Buster",
+      "teamId": "metal-maniacs",
+      "driver": "Mark 'Markie' Wylde",
+      "kind": "car",
+      "description": "Metal Maniacs vehicle associated with Mark Wylde; it is lost in The Speed of Silence.",
+      "imagen":"assets/images/vehicles/veh-spine-buster.jpg"
+    },
+    {
+      "id": "veh-rat-ified",
+      "name": "Rat-ified",
+      "teamId": "metal-maniacs",
+      "driver": "Mitchell 'Monkey' McClurg",
+      "kind": "car",
+      "description": "Metal Maniacs vehicle associated with Monkey McClurg.",
+      "imagen":"assets/images/vehicles/veh-rat-ified.jpg"
+    },
+    {
+      "id": "veh-jack-hammer",
+      "name": "Jack Hammer",
+      "teamId": "metal-maniacs",
+      "driver": "Deezel 'Porkchop' Riggs",
+      "kind": "car",
+      "description": "Metal Maniacs vehicle driven by Porkchop Riggs before it is lost in the Water Realm.",
+      "imagen":"assets/images/vehicles/veh-jack-hammer.jpg"
+    },
+    {
+      "id": "veh-jaw-jammer",
+      "name": "Jaw Jammer",
+      "teamId": "metal-maniacs",
+      "driver": "Deezel 'Porkchop' Riggs",
+      "kind": "motorcycle",
+      "description": "Motorcycle used by Porkchop in the Neon Pipeline Realm.",
+      "imagen":"assets/images/vehicles/veh-jaw-jammer.jpg"
+    },
+    {
+      "id": "veh-octainium",
+      "name": "Octainium",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "One of the nine main Silencerz models included in the 2005 vehicle assortment.",
+      "imagen":"assets/images/vehicles/veh-octainium.jpg"
+    },
+    {
+      "id": "veh-nitrium",
+      "name": "Nitrium",
+      "teamId": "tezla-team",
+      "driver": "Dr. Peter Tezla",
+      "kind": "car",
+      "description": "Silencerz vehicle used by Dr. Tezla during the escape from the AcceleDrome.",
+      "imagen":"assets/images/vehicles/veh-nitrium.jpg"
+    },
+    {
+      "id": "veh-anthracite",
+      "name": "Anthracite",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "One of the main Silencerz vehicle models.",
+      "imagen":"assets/images/vehicles/veh-anthracite.jpg"
+    },
+    {
+      "id": "veh-iridium",
+      "name": "Iridium",
+      "teamId": "silencerz",
+      "driver": "Major Jack Wheeler",
+      "kind": "car",
+      "description": "Silencerz vehicle associated with Major Jack Wheeler; it can change shape in the series.",
+      "imagen":"assets/images/vehicles/veh-iridium.jpg"
+    },
+    {
+      "id": "veh-carbide",
+      "name": "Carbide",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "One of the main Silencerz vehicle models.",
+      "imagen":"assets/images/vehicles/veh-carbide.jpg"
+    },
+    {
+      "id": "veh-covelight",
+      "name": "Covelight",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "One of the main Silencerz vehicle models.",
+      "imagen":"assets/images/vehicles/veh-covelight.jpg"
+    },
+    {
+      "id": "veh-accelium",
+      "name": "Accelium",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "One of the main Silencerz vehicle models.",
+      "imagen":"assets/images/vehicles/veh-accelium.jpg"
+    },
+    {
+      "id": "veh-metaloid",
+      "name": "Metaloid",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "One of the main Silencerz vehicle models.",
+      "imagen":"assets/images/vehicles/veh-metaloid.jpg"
+    },
+    {
+      "id": "veh-technetium",
+      "name": "Technetium",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "car",
+      "description": "Silencerz vehicle associated with Banjee Castillo in community listings; the attribution should be checked against the scenes.",
+      "imagen":"assets/images/vehicles/veh-technetium.jpg"
+    },
+    {
+      "id": "veh-magnesium",
+      "name": "Magnesium",
+      "teamId": "silencerz",
+      "driver": "Unconfirmed",
+      "kind": "motorcycle",
+      "description": "Alternate form of a Silencerz vehicle associated with the transformations shown in Breaking Point.",
+      "imagen":"assets/images/vehicles/veh-magnesium.jpg"
+    },
+    {
+      "id": "veh-rd-01",
+      "name": "RD-01",
+      "teamId": "racing-drones",
+      "driver": "Unconfirmed",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model.",
+      "imagen":"assets/images/vehicles/veh-rd-01.jpg"
+    },
+    {
+      "id": "veh-rd-02",
+      "name": "RD-02",
+      "teamId": "racing-drones",
+      "driver": "RD-S1",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model used by RD-S1.",
+      "imagen":"assets/images/vehicles/veh-rd-02.jpg"
+    },
+    {
+      "id": "veh-rd-03",
+      "name": "RD-03",
+      "teamId": "racing-drones",
+      "driver": "RD-S1 (community attribution)",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model.",
+      "imagen":"assets/images/vehicles/veh-rd-03.jpg"
+    },
+    {
+      "id": "veh-rd-04",
+      "name": "RD-04",
+      "teamId": "racing-drones",
+      "driver": "RD-L1 (community attribution)",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model.",
+      "imagen":"assets/images/vehicles/veh-rd-04.jpg"
+    },
+    {
+      "id": "veh-rd-05",
+      "name": "RD-05",
+      "teamId": "racing-drones",
+      "driver": "RD-L1",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model used by RD-L1.",
+      "imagen":"assets/images/vehicles/veh-rd-05.jpg"
+    },
+    {
+      "id": "veh-rd-06",
+      "name": "RD-06",
+      "teamId": "racing-drones",
+      "driver": "RD-S1",
+      "kind": "drone_vehicle",
+      "description": "Racing Drone vehicle model used by RD-S1; a chrome die-cast variant appeared with The Speed of Silence DVD package.",
+      "imagen":"assets/images/vehicles/veh-rd-06.jpg"
+    },
+    {
+      "id": "veh-rd-07",
+      "name": "RD-07",
+      "teamId": "racing-drones",
+      "driver": "RD-M (community attribution)",
+      "kind": "drone_motorcycle",
+      "description": "Racing Drones motorcycle model used in Breaking Point.",
+      "imagen":"assets/images/vehicles/veh-rd-07.jpg"
+    },
+    {
+      "id": "veh-rd-08",
+      "name": "RD-08",
+      "teamId": "racing-drones",
+      "driver": "RD-L1",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model used by RD-L1.",
+      "imagen":"assets/images/vehicles/veh-rd-08.jpg"
+    },
+    {
+      "id": "veh-rd-09",
+      "name": "RD-09",
+      "teamId": "racing-drones",
+      "driver": "Gelorum",
+      "kind": "drone_vehicle",
+      "description": "Signature vehicle of Gelorum within the Racing Drones.",
+      "imagen":"assets/images/vehicles/veh-rd-09.jpg"
+    },
+    {
+      "id": "veh-rd-10",
+      "name": "RD-10",
+      "teamId": "racing-drones",
+      "driver": "RD-S1 (community attribution)",
+      "kind": "drone_vehicle",
+      "description": "Racing Drones vehicle model.",
+      "imagen":"assets/images/vehicles/veh-rd-10.jpg"
+    },
+    {
+      "id": "veh-krazy-8s",
+      "name": "Krazy 8s",
+      "teamId": "tezla-team",
+      "driver": "Dr. Tezla's Team",
+      "kind": "support_vehicle",
+      "description": "Vehicle listed under Dr. Tezla's Team in the archived catalogue.",
+      "imagen":"assets/images/vehicles/veh-krazy-8s.jpg"
+    }
+  ],
+  "realms": [
+    {
+      "id": "realm-swamp-realm",
+      "name": "Swamp Realm",
+      "description": "Shifting track between giant trees and a swamp; the terrain and racing line force drivers to keep searching for grip.",
+      "skillTested": "Holding the racing line with maximum grip.",
+      "hazards": [
+        "giant mosquitoes",
+        "worms",
+        "swamp creatures"
+      ],
+      "acceleChargerId": "charger-swamp-realm",
+      "imagen":"assets/images/realms/realm-swamp-realm.png"
+    },
+    {
+      "id": "realm-canyon-realm",
+      "name": "Canyon Realm",
+      "description": "Circuit crossing a deep canyon, with jumps and steep drops.",
+      "skillTested": "Landing jumps correctly.",
+      "hazards": [
+        "cliffs",
+        "jumps"
+      ],
+      "acceleChargerId": "charger-canyon-realm",
+      "imagen":"assets/images/realms/realm-canyon-realm.png"
+    },
+    {
+      "id": "realm-chrome-realm",
+      "name": "Chrome Realm",
+      "description": "Realm of huge metal spheres and reflective surfaces that make it hard to tell what is real from what is reflected.",
+      "skillTested": "Telling reflections and illusions apart from real objects.",
+      "hazards": [
+        "chrome spheres",
+        "reflections"
+      ],
+      "acceleChargerId": "charger-chrome-realm",
+      "imagen":"assets/images/realms/realm-chrome-realm.png"
+    },
+    {
+      "id": "realm-fog-realm",
+      "name": "Fog Realm",
+      "description": "Realm of thick fog and dangerous tight turns; the Racing Drones had completed it before the events of Ignition.",
+      "skillTested": "Driving with very low visibility.",
+      "hazards": [
+        "dense fog",
+        "tight turns"
+      ],
+      "acceleChargerId": "charger-fog-realm",
+      "imagen":"assets/images/realms/realm-fog-realm.png"
+    },
+    {
+      "id": "realm-storm-realm",
+      "name": "Storm Realm",
+      "description": "Tracks that wind around enormous clouds, with lightning and electrical storms.",
+      "skillTested": "Staying focused and avoiding distractions.",
+      "hazards": [
+        "lightning",
+        "electrical storms"
+      ],
+      "acceleChargerId": "charger-storm-realm",
+      "imagen":"assets/images/realms/realm-storm-realm.png"
+    },
+    {
+      "id": "realm-ice-realm",
+      "name": "Ice Realm",
+      "description": "Frozen realm with slippery surfaces and extreme conditions; it also appears in complementary web material.",
+      "skillTested": "Keeping control and friction on icy surfaces.",
+      "hazards": [
+        "ice",
+        "snow",
+        "low traction"
+      ],
+      "acceleChargerId": "charger-ice-realm",
+      "imagen":"assets/images/realms/realm-ice-realm.png"
+    },
+    {
+      "id": "realm-wind-realm",
+      "name": "Wind Realm",
+      "description": "Realm hit by vortices, tornadoes, debris thrown at high speed and swaying tracks.",
+      "skillTested": "Staying calm and in control under extreme winds.",
+      "hazards": [
+        "vortices",
+        "tornadoes",
+        "high-speed debris"
+      ],
+      "acceleChargerId": "charger-wind-realm",
+      "imagen":"assets/images/realms/realm-wind-realm.png"
+    },
+    {
+      "id": "realm-junk-realm",
+      "name": "Junk Realm",
+      "description": "Scrapyard realm with obstacles and unstable surfaces; it appears in Breaking Point.",
+      "skillTested": "Adapting to an unpredictable course full of obstacles.",
+      "hazards": [
+        "scrap heaps",
+        "moving obstacles"
+      ],
+      "acceleChargerId": "charger-junk-realm",
+      "imagen":"assets/images/realms/realm-junk-realm.png"
+    },
+    {
+      "id": "realm-cavern-realm",
+      "name": "Cavern Realm",
+      "description": "Dark realm with sudden turns, drops, unlit areas and falling rocks.",
+      "skillTested": "Driving in the dark and dodging obstacles.",
+      "hazards": [
+        "giant bats",
+        "falling rocks",
+        "stalactites",
+        "stalagmites"
+      ],
+      "acceleChargerId": "charger-cavern-realm",
+      "imagen":"assets/images/realms/realm-cavern-realm.png"
+    },
+    {
+      "id": "realm-water-realm",
+      "name": "Water Realm",
+      "description": "The circuit runs above, over and under the ocean, including submerged stretches inside transparent tubes.",
+      "skillTested": "Avoiding hydroplaning and skids.",
+      "hazards": [
+        "sea creatures",
+        "flooded sections",
+        "currents"
+      ],
+      "acceleChargerId": "charger-water-realm",
+      "imagen":"assets/images/realms/realm-water-realm.png"
+    },
+    {
+      "id": "realm-solar-realm",
+      "name": "Solar Realm",
+      "description": "Realm of extreme heat and solar flares that can damage tires.",
+      "skillTested": "Driving efficiently to withstand the heat.",
+      "hazards": [
+        "solar flares",
+        "intense heat"
+      ],
+      "acceleChargerId": "charger-solar-realm",
+      "imagen":"assets/images/realms/realm-solar-realm.png"
+    },
+    {
+      "id": "realm-cliffside-realm",
+      "name": "Cliffside Realm",
+      "description": "Cliff track with hairpin turns and rockfalls.",
+      "skillTested": "Hitting the apex of every turn correctly.",
+      "hazards": [
+        "landslides",
+        "falling rocks",
+        "vultures"
+      ],
+      "acceleChargerId": "charger-cliffside-realm",
+      "imagen":"assets/images/realms/realm-cliffside-realm.png"
+    },
+    {
+      "id": "realm-labyrinth-realm",
+      "name": "Labyrinth Realm",
+      "description": "Maze of turns and intersections, inhabited by creatures known as Maze Minotaurs.",
+      "skillTested": "Remembering the route and finding your way when lost.",
+      "hazards": [
+        "Maze Minotaurs",
+        "confusing corridors and turns"
+      ],
+      "acceleChargerId": "charger-labyrinth-realm",
+      "imagen":"assets/images/realms/realm-labyrinth-realm.png"
+    },
+    {
+      "id": "realm-metro-realm",
+      "name": "Metro Realm",
+      "description": "Seemingly deserted night city, linked by streets and intersections that require handling traffic.",
+      "skillTested": "Mastering braking, cornering and driving through traffic.",
+      "hazards": [
+        "traffic",
+        "Kamikaze trucks",
+        "urban intersections"
+      ],
+      "acceleChargerId": "charger-metro-realm",
+      "imagen":"assets/images/realms/realm-metro-realm.png"
+    },
+    {
+      "id": "realm-neon-pipeline-realm",
+      "name": "Neon Pipeline Realm",
+      "description": "Realm of glowing pipes and conduits with track sections in different orientations.",
+      "skillTested": "Keeping control in pipes, walls and inverted sections.",
+      "hazards": [
+        "pipes",
+        "inverted sections"
+      ],
+      "acceleChargerId": "charger-neon-pipeline-realm",
+      "imagen":"assets/images/realms/realm-neon-pipeline-realm.png"
+    },
+    {
+      "id": "realm-reactor-realm",
+      "name": "Reactor Realm",
+      "description": "Circuit set in a nuclear power plant, with active machinery, sentinels and advancing toxic waste.",
+      "skillTested": "Keeping pace with the group in dangerous conditions.",
+      "hazards": [
+        "active machinery",
+        "sentinels",
+        "toxic waste"
+      ],
+      "acceleChargerId": "charger-reactor-realm",
+      "imagen":"assets/images/realms/realm-reactor-realm.png"
+    },
+    {
+      "id": "realm-ruins-realm",
+      "name": "Ruins Realm",
+      "description": "Realm of ancient ruins, colossal statues and stone structures; some sections threaten to collapse.",
+      "skillTested": "Getting through an ancient, unstable circuit without losing control.",
+      "hazards": [
+        "stone colossi",
+        "collapsing pillars",
+        "four-headed stone creature"
+      ],
+      "acceleChargerId": "charger-ruins-realm",
+      "imagen":"assets/images/realms/realm-ruins-realm.png"
+    },
+    {
+      "id": "realm-lava-realm",
+      "name": "Lava Realm",
+      "description": "Volcanic setting with burning rocks, eruptions and magma geysers.",
+      "skillTested": "Managing the tires and keeping them in optimal condition.",
+      "hazards": [
+        "flaming rocks",
+        "eruptions",
+        "magma geysers"
+      ],
+      "acceleChargerId": "charger-lava-realm",
+      "imagen":"assets/images/realms/realm-lava-realm.png"
+    },
+    {
+      "id": "realm-cosmic-realm",
+      "name": "Cosmic Realm",
+      "description": "Track made of planetary rings suspended in space, with meteors and reduced gravity.",
+      "skillTested": "Controlling the car at high speed and generating enough downforce.",
+      "hazards": [
+        "meteor showers",
+        "black hole",
+        "reduced gravity"
+      ],
+      "acceleChargerId": "charger-cosmic-realm",
+      "imagen":"assets/images/realms/realm-cosmic-realm.png"
+    },
+    {
+      "id": "realm-blizzard-realm",
+      "name": "Blizzard Realm",
+      "description": "Realm of blizzards, sleet, ice and deep snow that can bury vehicles and cut visibility to zero.",
+      "skillTested": "Not losing control in an extreme blizzard.",
+      "hazards": [
+        "blizzards",
+        "sleet",
+        "ice",
+        "deep snow"
+      ],
+      "acceleChargerId": "charger-blizzard-realm",
+      "imagen":"assets/images/realms/realm-blizzard-realm.png"
+    },
+    {
+      "id": "realm-cybergrid-realm",
+      "name": "Cybergrid Realm",
+      "description": "Electrified track with a grid of 90-degree turns and electrical countermeasures.",
+      "skillTested": "Perfecting 90-degree turns.",
+      "hazards": [
+        "electric shocks",
+        "sharp turns",
+        "countermeasures"
+      ],
+      "acceleChargerId": "charger-cybergrid-realm",
+      "imagen":"assets/images/realms/realm-cybergrid-realm.png"
+    },
+    {
+      "id": "realm-monument-realm",
+      "name": "Monument Realm",
+      "description": "Realm of ancient ruins and monuments where inscriptions must be interpreted to complete the race; the Drones had beaten it before Ignition.",
+      "skillTested": "Deciphering ancient writing to find the way.",
+      "hazards": [
+        "inscriptions",
+        "ancient ruins"
+      ],
+      "acceleChargerId": "charger-monument-realm",
+      "imagen":"assets/images/realms/realm-monument-realm.png"
+    },
+    {
+      "id": "realm-desert-realm",
+      "name": "Desert Realm",
+      "description": "Arid realm with quicksand, rocky passes, sandstorms and giant scorpions.",
+      "skillTested": "Driving in desert conditions and on unstable terrain.",
+      "hazards": [
+        "quicksand",
+        "sandstorms",
+        "giant scorpions"
+      ],
+      "acceleChargerId": "charger-desert-realm",
+      "imagen":"assets/images/realms/realm-desert-realm.png"
+    },
+    {
+      "id": "realm-warped-realm",
+      "name": "Warped Realm",
+      "description": "Realm where the laws of physics stop behaving normally, including gravity.",
+      "skillTested": "Adapting to an environment where physical references and gravity are unreliable.",
+      "hazards": [
+        "altered gravity",
+        "unconventional physics"
+      ],
+      "acceleChargerId": "charger-warped-realm",
+      "imagen":"assets/images/realms/realm-warped-realm.png"
+    },
+    {
+      "id": "realm-micro-realm",
+      "name": "Micro Realm",
+      "description": "Realm where cars shrink to toy size and everyday obstacles become enormous.",
+      "skillTested": "Adapting to the change of scale and dodging much larger obstacles.",
+      "hazards": [
+        "giant car-scale obstacles",
+        "scale changes"
+      ],
+      "acceleChargerId": "charger-micro-realm",
+      "imagen":"assets/images/realms/realm-micro-realm.png"
+    },
+    {
+      "id": "realm-forest-realm",
+      "name": "Forest Realm",
+      "description": "Hypothetical Realm: the wiki records a secondary reference suggesting that Forest may have existed in an early version of the project and points to the Hazard card Forest Inferno as evidence. There is no confirmed Forest Realm race in the films and no Realm card with that name.",
+      "skillTested": null,
+      "hazards": [
+        "Forest Inferno (secondary reference; does not by itself prove the Realm exists)"
+      ],
+      "acceleChargerId": "charger-forest-realm",
+      "imagen":"assets/images/realms/realm-forest-realm.png"
+    },
+    {
+      "id": "realm-unknown-symbol-01",
+      "name": "Unknown Realm Symbol 01",
+      "description": "Wheel of Power symbol cited as one of four symbols whose name and environment are not identified in the story material consulted. No Realm name is assigned and no environment is assumed.",
+      "skillTested": null,
+      "hazards": [],
+      "imagen":"assets/images/realms/realm-unknown-symbol-01.png"
+    },
+    {
+      "id": "realm-unknown-symbol-02",
+      "name": "Unknown Realm Symbol 02",
+      "description": "Wheel of Power symbol cited as one of four symbols whose name and environment are not identified in the story material consulted. No Realm name is assigned and no environment is assumed.",
+      "skillTested": null,
+      "hazards": [],
+      "imagen":"assets/images/realms/realm-unknown-symbol-02.png"
+    },
+    {
+      "id": "realm-unknown-symbol-03",
+      "name": "Unknown Realm Symbol 03",
+      "description": "Wheel of Power symbol cited as one of four symbols whose name and environment are not identified in the story material consulted. No Realm name is assigned and no environment is assumed.",
+      "skillTested": null,
+      "hazards": [],
+      "imagen":"assets/images/realms/realm-unknown-symbol-03.png"
+    },
+    {
+      "id": "realm-unknown-symbol-04",
+      "name": "Unknown Realm Symbol 04",
+      "description": "Wheel of Power symbol cited as one of four symbols whose name and environment are not identified in the story material consulted. No Realm name is assigned and no environment is assumed.",
+      "skillTested": null,
+      "hazards": [],
+      "imagen":"assets/images/realms/realm-unknown-symbol-04.png"
+    }
+  ],
+  "accelechargers": [
+    {
+      "id": "charger-swamp-realm",
+      "name": "Sprout Road",
+      "realmId": "realm-swamp-realm",
+      "realmName": "Swamp Realm",
+      "imagen":"assets/images/accelechargers/charger-swamp-realm.png"
+    },
+    {
+      "id": "charger-canyon-realm",
+      "name": "Hyper-Jump",
+      "realmId": "realm-canyon-realm",
+      "realmName": "Canyon Realm",
+      "imagen":"assets/images/accelechargers/charger-canyon-realm.png"
+    },
+    {
+      "id": "charger-junk-realm",
+      "name": "Frictionless",
+      "realmId": "realm-junk-realm",
+      "realmName": "Junk Realm",
+      "imagen":"assets/images/accelechargers/charger-junk-realm.png"
+    },
+    {
+      "id": "charger-storm-realm",
+      "name": "Lightning Rod",
+      "realmId": "realm-storm-realm",
+      "realmName": "Storm Realm",
+      "imagen":"assets/images/accelechargers/charger-storm-realm.png"
+    },
+    {
+      "id": "charger-fog-realm",
+      "name": "Fog Vision",
+      "realmId": "realm-fog-realm",
+      "realmName": "Fog Realm",
+      "imagen":"assets/images/accelechargers/charger-fog-realm.png"
+    },
+    {
+      "id": "charger-ice-realm",
+      "name": "Slip Grip",
+      "realmId": "realm-ice-realm",
+      "realmName": "Ice Realm",
+      "imagen":"assets/images/accelechargers/charger-ice-realm.png"
+    },
+    {
+      "id": "charger-wind-realm",
+      "name": "Wind Shark",
+      "realmId": "realm-wind-realm",
+      "realmName": "Wind Realm",
+      "imagen":"assets/images/accelechargers/charger-wind-realm.png"
+    },
+    {
+      "id": "charger-chrome-realm",
+      "name": "Undistort",
+      "realmId": "realm-chrome-realm",
+      "realmName": "Chrome Realm",
+      "imagen":"assets/images/accelechargers/charger-chrome-realm.png"
+    },
+    {
+      "id": "charger-cavern-realm",
+      "name": "Night Sight",
+      "realmId": "realm-cavern-realm",
+      "realmName": "Cavern Realm",
+      "imagen":"assets/images/accelechargers/charger-cavern-realm.png"
+    },
+    {
+      "id": "charger-water-realm",
+      "name": "Hydroglide",
+      "realmId": "realm-water-realm",
+      "realmName": "Water Realm",
+      "imagen":"assets/images/accelechargers/charger-water-realm.png"
+    },
+    {
+      "id": "charger-cliffside-realm",
+      "name": "Turn & Burn",
+      "realmId": "realm-cliffside-realm",
+      "realmName": "Cliffside Realm",
+      "imagen":"assets/images/accelechargers/charger-cliffside-realm.png"
+    },
+    {
+      "id": "charger-labyrinth-realm",
+      "name": "Navigator",
+      "realmId": "realm-labyrinth-realm",
+      "realmName": "Labyrinth Realm",
+      "imagen":"assets/images/accelechargers/charger-labyrinth-realm.png"
+    },
+    {
+      "id": "charger-metro-realm",
+      "name": "Battering Bubble",
+      "realmId": "realm-metro-realm",
+      "realmName": "Metro Realm",
+      "imagen":"assets/images/accelechargers/charger-metro-realm.png"
+    },
+    {
+      "id": "charger-neon-pipeline-realm",
+      "name": "Wall Crawl",
+      "realmId": "realm-neon-pipeline-realm",
+      "realmName": "Neon Pipeline Realm",
+      "imagen":"assets/images/accelechargers/charger-neon-pipeline-realm.png"
+    },
+    {
+      "id": "charger-reactor-realm",
+      "name": "Sound Buffer",
+      "realmId": "realm-reactor-realm",
+      "realmName": "Reactor Realm",
+      "imagen":"assets/images/accelechargers/charger-reactor-realm.png"
+    },
+    {
+      "id": "charger-ruins-realm",
+      "name": "Phantom Form",
+      "realmId": "realm-ruins-realm",
+      "realmName": "Ruins Realm",
+      "imagen":"assets/images/accelechargers/charger-ruins-realm.png"
+    },
+    {
+      "id": "charger-cosmic-realm",
+      "name": "Light Speed",
+      "realmId": "realm-cosmic-realm",
+      "realmName": "Cosmic Realm",
+      "imagen":"assets/images/accelechargers/charger-cosmic-realm.png"
+    },
+    {
+      "id": "charger-lava-realm",
+      "name": "Impervious Tires",
+      "realmId": "realm-lava-realm",
+      "realmName": "Lava Realm",
+      "imagen":"assets/images/accelechargers/charger-lava-realm.png"
+    },
+    {
+      "id": "charger-solar-realm",
+      "name": "Anti-Gravitation",
+      "realmId": "realm-solar-realm",
+      "realmName": "Solar Realm",
+      "imagen":"assets/images/accelechargers/charger-solar-realm.png"
+    },
+    {
+      "id": "charger-blizzard-realm",
+      "name": "Total Traction",
+      "realmId": "realm-blizzard-realm",
+      "realmName": "Blizzard Realm",
+      "imagen":"assets/images/accelechargers/charger-blizzard-realm.png"
+    },
+    {
+      "id": "charger-cybergrid-realm",
+      "name": "Folding Corners",
+      "realmId": "realm-cybergrid-realm",
+      "realmName": "Cybergrid Realm",
+      "imagen":"assets/images/accelechargers/charger-cybergrid-realm.png"
+    },
+    {
+      "id": "charger-monument-realm",
+      "name": "2-D",
+      "realmId": "realm-monument-realm",
+      "realmName": "Monument Realm",
+      "imagen":"assets/images/accelechargers/charger-monument-realm.png"
+    },
+    {
+      "id": "charger-desert-realm",
+      "name": "Sand Speed",
+      "realmId": "realm-desert-realm",
+      "realmName": "Desert Realm",
+      "imagen":"assets/images/accelechargers/charger-desert-realm.png"
+    },
+    {
+      "id": "charger-warped-realm",
+      "name": "Teleport",
+      "realmId": "realm-warped-realm",
+      "realmName": "Warped Realm",
+      "imagen":"assets/images/accelechargers/charger-warped-realm.png"
+    },
+    {
+      "id": "charger-micro-realm",
+      "name": "Size Scaler",
+      "realmId": "realm-micro-realm",
+      "realmName": "Micro Realm",
+      "imagen":"assets/images/accelechargers/charger-micro-realm.png"
+    },
+    {
+      "id": "charger-forest-realm",
+      "name": "Forest Realm AcceleCharger",
+      "realmId": "realm-forest-realm",
+      "realmName": "Forest Realm",
+      "imagen":"assets/images/accelechargers/charger-forest-realm.png"
+    },
+    {
+      "id": "charger-unknown-symbol-01",
+      "name": "Unidentified AcceleCharger Symbol 01",
+      "realmId": "realm-unknown-symbol-01",
+      "realmName": null,
+      "imagen":"assets/images/accelechargers/charger-unknown-symbol-01.png"
+    },
+    {
+      "id": "charger-unknown-symbol-02",
+      "name": "Unidentified AcceleCharger Symbol 02",
+      "realmId": "realm-unknown-symbol-02",
+      "realmName": null,
+      "imagen":"assets/images/accelechargers/charger-unknown-symbol-02.png"
+    },
+    {
+      "id": "charger-unknown-symbol-03",
+      "name": "Unidentified AcceleCharger Symbol 03",
+      "realmId": "realm-unknown-symbol-03",
+      "realmName": null,
+      "imagen":"assets/images/accelechargers/charger-unknown-symbol-03.png"
+    },
+    {
+      "id": "charger-unknown-symbol-04",
+      "name": "Unidentified AcceleCharger Symbol 04",
+      "realmId": "realm-unknown-symbol-04",
+      "realmName": null,
+      "imagen":"assets/images/accelechargers/charger-unknown-symbol-04.png"
+    }
+  ]
+}
